@@ -1,0 +1,61 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    width="200"
+    height="200"
+    viewBox="0 0 200 200"
+>
+    <rect
+        width="200"
+        height="200"
+        rx="35"
+        fill="#f1faee"
+    />
+
+    <rect
+        x="45"
+        y="45"
+        width="110"
+        height="32"
+        rx="8"
+        fill="#1d3557"
+    />
+
+    <rect
+        x="45"
+        y="84"
+        width="110"
+        height="32"
+        rx="8"
+        fill="#457b9d"
+    />
+
+    <rect
+        x="45"
+        y="123"
+        width="110"
+        height="32"
+        rx="8"
+        fill="#1d3557"
+    />
+
+    <circle
+        cx="65"
+        cy="61"
+        r="6"
+        fill="#a8dadc"
+    />
+
+    <circle
+        cx="65"
+        cy="100"
+        r="6"
+        fill="#f1faee"
+    />
+
+    <circle
+        cx="65"
+        cy="139"
+        r="6"
+        fill="#a8dadc"
+    />
+</svg>

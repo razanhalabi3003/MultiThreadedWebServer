@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About the Project</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <img
+            class="logo"
+            src="/images/logo.svg"
+            alt="Server logo"
+        >
+
+        <div>
+            <h1>About the Project</h1>
+            <p>How the custom web server works.</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="/index.html">Home</a>
+        <a href="/about/about.html">About</a>
+        <a href="/contact/contact.html">Contact</a>
+        <a href="/docs/info.html">Server Information</a>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>Project Purpose</h2>
+
+            <p>
+                The goal of this project is to demonstrate how a web
+                server receives raw bytes over a TCP connection and
+                converts them into an HTTP request.
+            </p>
+
+            <p>
+                The server manually parses the HTTP request line,
+                locates the requested file and creates a complete
+                HTTP/1.0 response.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Concurrency</h2>
+
+            <p>
+                Every accepted client connection is handled in a
+                separate Python thread. Therefore, one slow client
+                does not prevent other clients from receiving files.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        Multi-Threaded Web Server
+    </footer>
+</body>
+</html>

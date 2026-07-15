@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f3f6f9;
+    color: #1f2933;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 35px 20px;
+    background-color: #1d3557;
+    color: white;
+    text-align: left;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 14px;
+    background-color: #457b9d;
+}
+
+nav a {
+    padding: 10px 18px;
+    border-radius: 7px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #1d3557;
+}
+
+main {
+    width: 900px;
+    max-width: 90%;
+    margin: 35px auto;
+}
+
+.card {
+    margin-bottom: 25px;
+    padding: 28px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.09);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #1d3557;
+}
+
+.card p,
+.card li {
+    line-height: 1.7;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 13px;
+    border: 1px solid #d3dce6;
+    text-align: left;
+}
+
+th {
+    background-color: #e7f0f7;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        width: 90%;
+        text-align: center;
+    }
+}

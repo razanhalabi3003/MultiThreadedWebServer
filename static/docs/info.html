@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Server Information</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <img
+            class="logo"
+            src="/images/logo.svg"
+            alt="Server logo"
+        >
+
+        <div>
+            <h1>Server Information</h1>
+            <p>Technical details about the HTTP server.</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="/index.html">Home</a>
+        <a href="/about/about.html">About</a>
+        <a href="/contact/contact.html">Contact</a>
+        <a href="/docs/info.html">Server Information</a>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>Technical Details</h2>
+
+            <table>
+                <tr>
+                    <th>Property</th>
+                    <th>Value</th>
+                </tr>
+
+                <tr>
+                    <td>Programming language</td>
+                    <td>Python</td>
+                </tr>
+
+                <tr>
+                    <td>Transport protocol</td>
+                    <td>TCP</td>
+                </tr>
+
+                <tr>
+                    <td>Application protocol</td>
+                    <td>HTTP/1.0</td>
+                </tr>
+
+                <tr>
+                    <td>Server address</td>
+                    <td>127.0.0.1</td>
+                </tr>
+
+                <tr>
+                    <td>Server port</td>
+                    <td>8080</td>
+                </tr>
+
+                <tr>
+                    <td>Concurrency mechanism</td>
+                    <td>One thread per client</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Implemented Status Codes</h2>
+
+            <ul>
+                <li>200 OK</li>
+                <li>400 Bad Request</li>
+                <li>403 Forbidden</li>
+                <li>404 Not Found</li>
+                <li>405 Method Not Allowed</li>
+                <li>500 Internal Server Error</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        Multi-Threaded HTTP/1.0 Web Server
+    </footer>
+</body>
+</html>

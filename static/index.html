@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Multi-Threaded Web Server</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <header>
+        <img
+            class="logo"
+            src="/images/logo.svg"
+            alt="Server logo"
+        >
+
+        <div>
+            <h1>Multi-Threaded Web Server</h1>
+            <p>A web page served directly by a Python TCP socket.</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="/index.html">Home</a>
+        <a href="/about/about.html">About</a>
+        <a href="/contact/contact.html">Contact</a>
+        <a href="/docs/info.html">Server Information</a>
+    </nav>
+
+    <main>
+        <section class="card">
+            <h2>Welcome</h2>
+
+            <p>
+                This page is served by a custom HTTP/1.0 web server.
+                The server was created without Flask, FastAPI,
+                Express or another web framework.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Main Features</h2>
+
+            <ul>
+                <li>Low-level TCP sockets</li>
+                <li>Manual HTTP request parsing</li>
+                <li>Static HTML, CSS and image files</li>
+                <li>Multi-threaded client handling</li>
+                <li>Directory traversal protection</li>
+                <li>HTTP error responses</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        Computer Networks Programming Assignment
+    </footer>
+</body>
+</html>
